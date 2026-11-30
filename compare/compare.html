@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEAM COMPARISON | KBO FAN ZONE</title>
+
+    <link rel="stylesheet" href="css/common.css">
+
+    <style>
+        .compare-hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #1b3452, #101827);
+        }
+
+        .compare-hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .compare-hero p {
+            color: #ccc;
+        }
+
+        .compare-content {
+            width: 90%;
+            max-width: 1100px;
+            margin: 60px auto;
+        }
+
+        .compare-content h2 {
+            margin-bottom: 25px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-bottom: 55px;
+        }
+
+        table {
+            width: 100%;
+            min-width: 650px;
+            border-collapse: collapse;
+            background: #1c293a;
+        }
+
+        th, td {
+            padding: 20px 12px;
+            text-align: center;
+            border: 1px solid #344357;
+        }
+
+        thead th {
+            background: #263c57;
+        }
+
+        tbody th {
+            background: #263c57;
+        }
+
+        .kia-text {
+            color: #ff455e;
+            font-weight: bold;
+        }
+
+        .samsung-text {
+            color: #55aaff;
+            font-weight: bold;
+        }
+
+        .lotte-text {
+            color: #8daee5;
+            font-weight: bold;
+        }
+
+        .hanwha-text {
+            color: #ff9c36;
+            font-weight: bold;
+        }
+
+        .stadium-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .stadium-card {
+            padding: 35px 20px;
+            text-align: center;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .stadium-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stadium-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .stadium-card p {
+            color: #eee;
+            line-height: 1.7;
+        }
+
+        .kia {
+            background: #c8102e;
+        }
+
+        .samsung {
+            background: #0066b3;
+        }
+
+        .lotte {
+            background: #172b4d;
+        }
+
+        .hanwha {
+            background: #e87500;
+        }
+
+        .compare-message {
+            margin-top: 50px;
+            padding: 30px;
+            background: #1c293a;
+            border-radius: 10px;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 700px) {
+            .compare-hero h1 {
+                font-size: 28px;
+            }
+
+            .stadium-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .compare-content {
+                width: 94%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">KBO FAN ZONE</a>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="teams/kia.html">KIA</a>
+        <a href="teams/samsung.html">SAMSUNG</a>
+        <a href="teams/lotte.html">LOTTE</a>
+        <a href="teams/hanwha.html">HANWHA</a>
+        <a href="compare.html">COMPARE</a>
+    </nav>
+</header>
+
+<section class="compare-hero">
+    <h1>TEAM COMPARISON</h1>
+    <p>FOUR TEAMS, FOUR DIFFERENT PASSIONS</p>
+    <p>네 구단의 역사와 특징을 비교해 보세요.</p>
+</section>
+
+<main class="compare-content">
+
+    <section>
+        <h2>⚾ TEAM INFORMATION</h2>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>항목</th>
+                        <th class="kia-text">KIA</th>
+                        <th class="samsung-text">SAMSUNG</th>
+                        <th class="lotte-text">LOTTE</th>
+                        <th class="hanwha-text">HANWHA</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>연고지</th>
+                        <td>광주</td>
+                        <td>대구</td>
+                        <td>부산</td>
+                        <td>대전</td>
+                    </tr>
+
+                    <tr>
+                        <th>창단 연도</th>
+                        <td>1982년</td>
+                        <td>1982년</td>
+                        <td>1982년</td>
+                        <td>1986년</td>
+                    </tr>
+
+                    <tr>
+                        <th>한국시리즈 우승</th>
+                        <td>12회</td>
+                        <td>8회</td>
+                        <td>2회</td>
+                        <td>1회</td>
+                    </tr>
+
+                    <tr>
+                        <th>상징</th>
+                        <td>호랑이</td>
+                        <td>사자</td>
+                        <td>거인</td>
+                        <td>독수리</td>
+                    </tr>
+
+                    <tr>
+                        <th>대표 색상</th>
+                        <td>빨강</td>
+                        <td>파랑</td>
+                        <td>네이비</td>
+                        <td>주황</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>🏟️ HOME STADIUM</h2>
+
+        <div class="stadium-grid">
+
+            <a href="teams/kia.html" class="stadium-card kia">
+                <h3>KIA TIGERS</h3>
+                <p>광주-기아 챔피언스 필드</p>
+                <p>광주광역시</p>
+            </a>
+
+            <a href="teams/samsung.html" class="stadium-card samsung">
+                <h3>SAMSUNG LIONS</h3>
+                <p>대구 삼성 라이온즈 파크</p>
+                <p>대구광역시</p>
+            </a>
+
+            <a href="teams/lotte.html" class="stadium-card lotte">
+                <h3>LOTTE GIANTS</h3>
+                <p>사직야구장</p>
+                <p>부산광역시</p>
+            </a>
+
+            <a href="teams/hanwha.html" class="stadium-card hanwha">
+                <h3>HANWHA EAGLES</h3>
+                <p>대전 한화생명 볼파크</p>
+                <p>대전광역시</p>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="compare-message">
+        <h2>FOUR TEAMS, ONE PASSION</h2>
+        <p>
+            각기 다른 역사와 문화를 가진 네 구단이지만
+            야구를 사랑하는 마음은 하나입니다.
+        </p>
+        <p>
+            여러분이 응원하는 구단은 어디인가요?
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>KBO FAN ZONE | Baseball Team Introduction Project</p>
+</footer>
+
+</body>
+</html>
