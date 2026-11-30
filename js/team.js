@@ -182,6 +182,11 @@ if (team) {
 
     document.getElementById("team-history").textContent =
         team.history;
+        document.getElementById("stadium-name").textContent =
+    team.stadium;
+
+document.getElementById("stadium-description").textContent =
+    `${team.city}을 연고로 하는 ${team.korean}의 홈구장입니다.`;
 
     document.getElementById("team-timeline").innerHTML =
         team.timeline.map(item => `<li>${item}</li>`).join("");
